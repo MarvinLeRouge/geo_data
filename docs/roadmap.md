@@ -11,3 +11,4 @@
 - [x] CHORE-002 - Make Dependabot update uv.lock only (lockfile-only strategy)
 - [x] DOCS-001 - Track the merged maintenance tasks in the roadmap
 - [x] DOCS-002 - Write the product context (generic cross-project geo data tool)
+- [x] CHORE-003 - Standard pull request template and PR title rule in CONTRIBUTING
