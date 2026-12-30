@@ -14,3 +14,4 @@
 - [x] CHORE-003 - Modèle de pull request standard et règle de titre de PR dans CONTRIBUTING
 - [x] CHORE-004 - Dependabot attend 7 jours avant de proposer une version tout juste publiée (`cooldown` sur chaque écosystème), contre les versions malveillantes ou instables reprises dès le premier jour ; les mises à jour de sécurité ne sont pas retardées
 - [x] DOCS-003 - Aligner l'introduction du README sur les autres projets du portfolio (menu de langue, titre, accroche, badges de stack et de qualité, Concept)
+- [x] DOCS-004 - Aligner les sections du README sur les autres projets du portfolio (noms, ordre, un pictogramme par section) et documenter le lancement du pipeline depuis un clone neuf
